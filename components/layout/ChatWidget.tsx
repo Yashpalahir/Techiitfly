@@ -1,8 +1,8 @@
 import Script from "next/script";
 
-// Current chatbot address (an ngrok fixed domain). If the chatbot moves, update it here (or set
+// Current chatbot address (Tailscale Funnel, permanent). If the chatbot moves, update it here (or set
 // NEXT_PUBLIC_CHAT_WIDGET_SRC) and redeploy. Copy the new code from the bot's "Website widget" settings.
-const DEFAULT_SRC = "https://overprice-establish-paradox.ngrok-free.dev/api/widget.js";
+const DEFAULT_SRC = "https://adityas-macbook-air.tail388943.ts.net/api/widget.js";
 const DEFAULT_BOT = "b_JThbSVCK8rnk98Y_";
 
 /**
