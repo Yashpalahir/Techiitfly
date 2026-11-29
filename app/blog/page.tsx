@@ -9,14 +9,14 @@ import BlogClient from "./BlogClient";
 export const metadata: Metadata = {
   title: "Blog",
   description:
-    "Guides on websites and apps for clinics, schools and small businesses in Pune.",
+    "Guides on websites, apps and AI for small businesses, plus our build-in-public series on creating an AI chatbot.",
   alternates: {
     canonical: "/blog",
   },
   openGraph: buildOpenGraph({
     title: "Blog | techiitfly",
     description:
-      "Guides on websites and apps for clinics, schools and small businesses in Pune.",
+      "Guides on websites, apps and AI for small businesses, plus our build-in-public series on creating an AI chatbot.",
     path: "/blog",
     image: "/og/home.png",
     alt: "techiitfly Blog",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   twitter: buildTwitter({
     title: "Blog | techiitfly",
     description:
-      "Guides on websites and apps for clinics, schools and small businesses in Pune.",
+      "Guides on websites, apps and AI for small businesses, plus our build-in-public series on creating an AI chatbot.",
     image: "/og/home.png",
   }),
 };
@@ -146,7 +146,7 @@ export default function BlogIndexPage() {
               margin: "0 auto 20px",
             }}
           >
-            Guides on websites and apps for clinics, schools and small businesses in Pune.
+            Guides on websites, apps and AI for small businesses, plus our build-in-public series on creating an AI chatbot.
           </p>
 
           {/* Quick value props pill strip */}

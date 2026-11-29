@@ -18,6 +18,11 @@ const CATEGORIES = [
     href: "/blog?category=Dentists+%26+Clinics",
   },
   {
+    label: "AI & Chatbots",
+    value: "AI & Chatbots",
+    href: "/blog?category=AI+%26+Chatbots",
+  },
+  {
     label: "Yoga & Wellness",
     value: "Yoga & Wellness",
     href: "/blog?category=Yoga+%26+Wellness",

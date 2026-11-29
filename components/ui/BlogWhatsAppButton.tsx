@@ -5,13 +5,17 @@ import { trackEvent } from "@/lib/tracking";
 interface BlogWhatsAppButtonProps {
   text?: string;
   location?: string;
+  message?: string;
 }
 
 export default function BlogWhatsAppButton({
   text = "Get a fixed quote on WhatsApp",
   location = "blog_post",
+  message,
 }: BlogWhatsAppButtonProps) {
-  const href =
+  const href = message
+    ? `https://wa.me/919373917738?text=${encodeURIComponent(message)}`
+    :
     "https://wa.me/919373917738?text=Hi%20techiitfly%2C%20I'd%20like%20to%20discuss%20a%20project.";
 
   return (

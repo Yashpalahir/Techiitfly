@@ -54,6 +54,26 @@ export default function ServicesSection() {
     },
   ];
 
+  services.push({
+    id: "ai-chatbots",
+    name: "AI Chatbots & Assistants",
+    badge: "IN DEVELOPMENT",
+    description:
+      "A chatbot that answers your customers from your own documents, Google Sheets and website, instead of guessing. We're building it in public.",
+    bullets: [
+      "Answers from your own data, with your rules and tone",
+      "Keeps up when your sheets, docs and website change",
+      "Works with OpenAI, Claude or Gemini, on your own key",
+    ],
+    ctaText: "Get early access",
+    ctaHref: `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(
+      "Hi techiitfly, I'd like early access to your AI chatbot."
+    )}`,
+    secondaryHref: "/blog?category=AI+%26+Chatbots",
+    secondaryText: "Follow the 45-day build →",
+    isExternal: true,
+  });
+
   if (SITE.showAppServices) {
     services.push({
       id: "apps",

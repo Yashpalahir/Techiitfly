@@ -5,6 +5,7 @@ import Hero from "@/components/hero/Hero";
 import ClientLogos from "@/components/sections/ClientLogos";
 import HowItWorks from "@/components/sections/HowItWorks";
 import ServicesSection from "@/components/sections/ServicesSection";
+import AiBuildBand from "@/components/sections/AiBuildBand";
 import SelectedWork from "@/components/sections/SelectedWork";
 import Testimonials from "@/components/sections/Testimonials";
 import FounderSection from "@/components/sections/FounderSection";
@@ -131,6 +132,9 @@ export default function Home() {
 
         {/* 4. OUR SERVICES (no prices on home) */}
         <ServicesSection />
+
+        {/* 4b. AI CHATBOT, BUILT IN PUBLIC */}
+        <AiBuildBand />
 
         {/* 5. OUR WORK (YogaGarhi, Yogic Path, Mathsy Meet) */}
         <SelectedWork />

@@ -18,6 +18,10 @@ export interface BlogPost {
   content: string;
   category?: string;
   faqs?: FAQItem[];
+  cover?: string;
+  coverAlt?: string;
+  author?: string;
+  authorRole?: string;
 }
 
 const BLOG_DIR = path.join(process.cwd(), "content/blog");
@@ -49,6 +53,10 @@ export function getAllPosts(): BlogPost[] {
       content,
       category: data.category || undefined,
       faqs: Array.isArray(data.faqs) ? data.faqs : undefined,
+      cover: data.cover || undefined,
+      coverAlt: data.coverAlt || undefined,
+      author: data.author || undefined,
+      authorRole: data.authorRole || undefined,
     });
   }
 
@@ -76,6 +84,10 @@ export function getPostBySlug(slug: string): BlogPost | null {
     content,
     category: data.category || undefined,
     faqs: Array.isArray(data.faqs) ? data.faqs : undefined,
+    cover: data.cover || undefined,
+    coverAlt: data.coverAlt || undefined,
+    author: data.author || undefined,
+    authorRole: data.authorRole || undefined,
   };
 }
 
