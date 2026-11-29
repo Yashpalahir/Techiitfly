@@ -1,9 +1,9 @@
 import Script from "next/script";
 
-// Current chatbot address. It's a temporary Cloudflare Tunnel address: it changes whenever the tunnel restarts,
+// Current chatbot address (ngrok free fixed domain). If it ever changes,
 // so update it here (or set NEXT_PUBLIC_CHAT_WIDGET_SRC) and redeploy. Copy the new code from the bot's
 // "Website widget" settings.
-const DEFAULT_SRC = "https://another-titanium-nvidia-gate.trycloudflare.com/api/widget.js";
+const DEFAULT_SRC = "https://overprice-establish-paradox.ngrok-free.dev/api/widget.js";
 const DEFAULT_BOT = "b_JThbSVCK8rnk98Y_";
 
 /**
