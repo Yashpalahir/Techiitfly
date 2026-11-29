@@ -88,7 +88,7 @@ export const SITE: SiteConfig = {
   googleReviewCount: undefined,
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://www.techiitfly.com",
   metaDescription:
-    "Website development company in Pune founded by IIT Bombay & NIT alumni (Yashpal Baldaniya, Rahul Singh Kotiyal, Aditya Chavhan). Fixed-price websites live in 7 days from ₹12,999.",
+    "Websites, AI chatbots and AI-powered platforms for businesses. A Pune development company founded by IIT Bombay & NIT alumni (Yashpal Baldaniya, Rahul Singh Kotiyal, Aditya Chavhan). Fixed-price websites live in 7 days.",
   showIitClaim: false,
   showAppServices: true,
   showItServices: false,
