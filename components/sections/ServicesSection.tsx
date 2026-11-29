@@ -9,6 +9,7 @@ interface ServiceCard {
   name: string;
   badge?: string;
   description: string;
+  price?: string;
   bullets: string[];
   ctaText: string;
   ctaHref: string;
@@ -60,6 +61,7 @@ export default function ServicesSection() {
     badge: "EARLY ACCESS",
     description:
       "An AI chatbot for your website that answers customers from your own documents, Google Sheets and website, instead of guessing.",
+    price: "From $499 setup + $49/month",
     bullets: [
       "Answers from your own data, with your rules and tone",
       "Chat bubble for any website, in your customers' language, with voice",
@@ -80,6 +82,7 @@ export default function ServicesSection() {
     name: "AI-Powered Platforms",
     description:
       "Custom web platforms with AI built in: search and answers over your company's knowledge, smart dashboards, and automation for everyday work.",
+    price: "From $4,999 · fixed quote after a free call",
     bullets: [
       "Ask your data questions in plain English (docs, sheets, databases)",
       "AI features added to your existing website or app",
@@ -236,6 +239,19 @@ export default function ServicesSection() {
               >
                 {svc.description}
               </p>
+              {svc.price && (
+                <p
+                  style={{
+                    fontFamily: "var(--font-geist-mono)",
+                    fontSize: "0.9rem",
+                    fontWeight: 600,
+                    color: "var(--accent)",
+                    margin: "0 0 16px",
+                  }}
+                >
+                  {svc.price}
+                </p>
+              )}
 
               {/* 3 Bullets */}
               <ul
