@@ -27,6 +27,7 @@ const geistMono = Geist_Mono({
 
 import { SITE } from "@/content/site";
 import Analytics from "@/components/analytics/Analytics";
+import ChatWidget from "@/components/layout/ChatWidget";
 import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
 import { ORGANIZATION_SCHEMA } from "@/lib/schema";
 
@@ -101,6 +102,7 @@ export default function RootLayout({
       <body className="grain">
         <Analytics />
         {children}
+        <ChatWidget />
       </body>
     </html>
   );
