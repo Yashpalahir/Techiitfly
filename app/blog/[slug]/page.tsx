@@ -38,14 +38,14 @@ export async function generateMetadata({
       title: exactTitle,
       description: post.description,
       path: `/blog/${post.slug}`,
-      image: "/og/home.png",
-      alt: `${exactTitle} | techiitfly`,
+      image: post.cover || "/og/home.png",
+      alt: post.coverAlt || `${exactTitle} | techiitfly`,
       type: "article",
     }),
     twitter: buildTwitter({
       title: exactTitle,
       description: post.description,
-      image: "/og/home.png",
+      image: post.cover || "/og/home.png",
     }),
   };
 }
@@ -69,6 +69,15 @@ function getReadTime(content: string) {
 }
 
 function getPostTag(slug: string) {
+  if (slug.startsWith("ai-chatbot")) {
+    return {
+      label: "BUILDING OUR AI CHATBOT",
+      color: "#38bdf8",
+      bg: "rgba(56, 189, 248, 0.12)",
+      border: "rgba(56, 189, 248, 0.28)",
+      icon: "🤖",
+    };
+  }
   if (slug.includes("cost") || slug.includes("pricing")) {
     return {
       label: "PRICING & BUDGET GUIDE",
@@ -127,7 +136,10 @@ export default async function BlogPostPage({
   }
 
   const allPosts = getAllPosts();
-  const relatedPost = allPosts.find((p) => p.slug !== post.slug) || null;
+  const relatedPost =
+    allPosts.find((p) => p.slug !== post.slug && p.category && p.category === post.category) ||
+    allPosts.find((p) => p.slug !== post.slug) ||
+    null;
   const readTime = getReadTime(post.content);
   const tag = getPostTag(post.slug);
 
@@ -138,11 +150,14 @@ export default async function BlogPostPage({
     description: post.description,
     datePublished: post.date,
     dateModified: post.updated || post.date,
-    author: {
-      "@type": "ProfessionalService",
-      "@id": "https://www.techiitfly.com/#organization",
-      name: "techiitfly",
-    },
+    author: post.author
+      ? { "@type": "Person", name: post.author, jobTitle: post.authorRole }
+      : {
+          "@type": "ProfessionalService",
+          "@id": "https://www.techiitfly.com/#organization",
+          name: "techiitfly",
+        },
+    ...(post.cover ? { image: `${SITE.siteUrl}${post.cover}` } : {}),
     publisher: {
       "@type": "ProfessionalService",
       "@id": "https://www.techiitfly.com/#organization",
@@ -373,7 +388,7 @@ export default async function BlogPostPage({
                   color: "var(--text)",
                 }}
               >
-                techiitfly
+                {post.author ? `${post.author} · ${post.authorRole || "techiitfly"}` : "techiitfly"}
               </span>
               <div
                 style={{
@@ -396,6 +411,24 @@ export default async function BlogPostPage({
               </div>
             </div>
           </div>
+
+          {post.cover && (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              src={post.cover}
+              alt={post.coverAlt || post.title}
+              width={1200}
+              height={630}
+              style={{
+                width: "100%",
+                height: "auto",
+                borderRadius: "14px",
+                border: "1px solid var(--border)",
+                marginBottom: "32px",
+                display: "block",
+              }}
+            />
+          )}
 
           {/* Lead Summary Highlight Box */}
           <div
@@ -498,6 +531,11 @@ export default async function BlogPostPage({
                         <BlogWhatsAppButton
                           text={btnText}
                           location={`blog_${post.slug}`}
+                          message={
+                            post.category === "AI & Chatbots"
+                              ? "Hi techiitfly, I read your AI chatbot series and have a question."
+                              : undefined
+                          }
                         />
                       </div>
                     );
