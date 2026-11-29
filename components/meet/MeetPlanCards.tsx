@@ -21,7 +21,7 @@ export default function MeetPlanCards({
   const phone = SITE.phoneRaw.replace(/[^0-9]/g, "");
 
   const customFeatureText = customFeatureFrom
-    ? `Custom features: available as a paid add-on (from ₹${customFeatureFrom.toLocaleString("en-IN")}, quoted per request)`
+    ? `Custom features: available as a paid add-on (from $${customFeatureFrom.toLocaleString("en-US")}, quoted per request)`
     : "Custom features: available as a paid add-on (quoted per request)";
 
   const academyCustomFeatureText = `Custom features included — planned with you during onboarding (fair use: up to ${
@@ -241,7 +241,7 @@ export default function MeetPlanCards({
                 lineHeight: 1,
               }}
             >
-              {billing === "monthly" ? "₹999" : "₹9,990"}
+              {billing === "monthly" ? "$15" : "$150"}
               <span
                 style={{
                   fontFamily: "var(--font-geist-mono)",
@@ -262,7 +262,7 @@ export default function MeetPlanCards({
                   marginTop: "4px",
                 }}
               >
-                ₹832.50 / month (2 months free included)
+                $12.50 / month (2 months free included)
               </div>
             )}
           </div>
@@ -527,7 +527,7 @@ export default function MeetPlanCards({
                 lineHeight: 1,
               }}
             >
-              {billing === "monthly" ? "₹1,999" : "₹19,990"}
+              {billing === "monthly" ? "$29" : "$290"}
               <span
                 style={{
                   fontFamily: "var(--font-geist-mono)",
@@ -548,7 +548,7 @@ export default function MeetPlanCards({
                   marginTop: "4px",
                 }}
               >
-                ₹1,665.80 / month (2 months free included)
+                $24.17 / month (2 months free included)
               </div>
             )}
           </div>

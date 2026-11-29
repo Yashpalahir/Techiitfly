@@ -3,7 +3,7 @@ import { PRICING_CONFIG } from "@/content/pricing";
 
 const customFeatureFrom = PRICING_CONFIG.meet.customFeatureFrom;
 const customStartingText = customFeatureFrom
-  ? `starting from ₹${customFeatureFrom.toLocaleString("en-IN")}`
+  ? `starting from $${customFeatureFrom.toLocaleString("en-US")}`
   : "quoted per request";
 
 export const MEET_FAQS = [

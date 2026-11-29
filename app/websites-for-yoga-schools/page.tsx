@@ -175,7 +175,7 @@ const YOGA_WEBSITE_ESSENTIALS = [
 const YOGA_FAQS = [
   {
     q: "How much does a website for a yoga school or retreat cost?",
-    a: "Our yoga school website packages start from ₹12,999 with fixed, upfront pricing. There are zero monthly platform commissions or hidden software fees. You can view our full tier options and optional add-ons on our pricing page.",
+    a: "Our yoga school website packages start from $499 with fixed, upfront pricing. There are zero monthly platform commissions or hidden software fees. You can view our full tier options and optional add-ons on our pricing page.",
   },
   {
     q: "How fast will our yoga school website be ready?",
@@ -991,7 +991,7 @@ export default function YogaSchoolsPage() {
                       margin: "0 0 10px",
                     }}
                   >
-                    Websites from ₹12,999
+                    Websites from $499
                   </h3>
                   <p
                     style={{
@@ -1391,7 +1391,7 @@ export default function YogaSchoolsPage() {
                   href="/pricing"
                   style={{ color: "var(--yoga-muted)", textDecoration: "underline" }}
                 >
-                  Pricing from ₹12,999
+                  Pricing from $499
                 </Link>
                 <span>·</span>
                 <Link

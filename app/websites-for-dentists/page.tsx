@@ -36,7 +36,7 @@ export const metadata: Metadata = {
 const DENTIST_FAQS = [
   {
     q: "How much does a dental clinic website cost?",
-    a: "Our dental clinic website packages start from ₹12,999 with fixed, upfront pricing and zero monthly platform fees. You can view full package tiers and optional add-ons on our pricing page.",
+    a: "Our dental clinic website packages start from $499 with fixed, upfront pricing and zero monthly platform fees. You can view full package tiers and optional add-ons on our pricing page.",
   },
   {
     q: "Will this website help our clinic rank on Google Maps and Local Search in Pune?",
@@ -701,7 +701,7 @@ export default function WebsitesForDentistsPage() {
                 marginTop: "8px",
               }}
             >
-              Websites from ₹12,999
+              Websites from $499
             </h2>
             <p
               style={{
@@ -735,7 +735,7 @@ export default function WebsitesForDentistsPage() {
               </span>
             </div>
             <div style={{ fontFamily: "var(--font-instrument-serif)", fontSize: "clamp(2.6rem, 4.5vw, 3.6rem)", color: "var(--text)", marginBottom: "12px" }}>
-              Websites from ₹12,999
+              Websites from $499
             </div>
             <p style={{ fontFamily: "var(--font-geist-sans)", fontSize: "0.96rem", color: "var(--muted)", lineHeight: 1.6, maxWidth: "560px", margin: "0 auto 26px" }}>
               Includes custom mobile-first layout, doctor profile, treatment pages (root canal, implants, aligners, whitening), clinic timings, Google Maps directions, WhatsApp booking, and full source code ownership.
@@ -761,7 +761,7 @@ export default function WebsitesForDentistsPage() {
                 <span>→</span>
               </Link>
               <a
-                href={getWhatsAppUrl("Hi techiitfly, I'd like to get a quote for a dental clinic website starting from ₹12,999.")}
+                href={getWhatsAppUrl("Hi techiitfly, I'd like to get a quote for a dental clinic website starting from $499.")}
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{

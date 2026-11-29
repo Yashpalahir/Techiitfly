@@ -68,7 +68,7 @@ export function trackEvent(
 
   const pagePath = window.location.pathname;
   const utmSource = getStoredUtmSource() || "direct";
-  const currency = extraData?.currency || "INR";
+  const currency = extraData?.currency || "USD";
 
   // Google Analytics / Google Ads gtag
   if (typeof (window as unknown as { gtag?: Function }).gtag === "function") {

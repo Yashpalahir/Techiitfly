@@ -13,17 +13,17 @@ You work directly with the technical founders who engineer your site — no midd
 - Complete Ownership: Full ownership of code, assets, and design files transferred on final payment.
 - High Performance: 100% Google PageSpeed scores, mobile-first design, fast Next.js/React engineering.
 
-## Packages & Pricing (INR, excluding GST)
-- Starter Website (from ₹12,999): Up to 5 pages, mobile-friendly design, contact form, WhatsApp button, basic SEO, live in 7 days.
-- Business Website (from ₹29,999): Up to 10 pages, custom design, CMS admin panel, Google Analytics, Google Maps, live in 7–10 days.
-- Premium / Ecommerce (from ₹59,999): 15+ pages or complete online store, payment gateway, inventory, advanced SEO, live in 14–21 days.
-- Mobile Applications (from ₹99,999): iOS & Android cross-platform apps with Flutter/React Native.
-- Website Maintenance (₹2,500 / month): Security patches, backups, uptime monitoring, monthly content updates.
+## Packages & Pricing (USD)
+- Starter Website (from $499): Up to 5 pages, mobile-friendly design, contact form, WhatsApp button, basic SEO, live in 7 days.
+- Business Website (from $999): Up to 10 pages, custom design, CMS admin panel, Google Analytics, Google Maps, live in 7–10 days.
+- Premium / Ecommerce (from $1,999): 15+ pages or complete online store, payment gateway, inventory, advanced SEO, live in 14–21 days.
+- Mobile Applications (from $2,999): iOS & Android cross-platform apps with Flutter/React Native.
+- Website Maintenance ($49 / month): Security patches, backups, uptime monitoring, monthly content updates.
 Full pricing details: https://www.techiitfly.com/pricing
 Website cost guide: https://www.techiitfly.com/website-cost-india
 
 ## In-house Products
-- Mathsy Meet: Live online classroom platform tailored for mathematics tutors with real geometry tools (compass, protractor), PDF whiteboard, screen sharing, and tablet pairing. Pricing: ₹999 / month per tutor. URL: https://www.techiitfly.com/mathsy-meet
+- Mathsy Meet: Live online classroom platform tailored for mathematics tutors with real geometry tools (compass, protractor), PDF whiteboard, screen sharing, and tablet pairing. Pricing: $15 / month per tutor. URL: https://www.techiitfly.com/mathsy-meet
 
 ## Featured Client Work
 - YogaGarhi (Yoga Alliance School in Bali & Rishikesh): https://www.techiitfly.com/work/yogagarhi
@@ -46,7 +46,7 @@ Q: Where is techiitfly located?
 A: techiitfly is based in Pune, Maharashtra, India, and serves clients across India and globally.
 
 Q: How much does a website cost with techiitfly?
-A: Starter websites start at ₹12,999, Business websites start at ₹29,999, and Ecommerce/Premium websites start at ₹59,999 (excluding GST).
+A: Starter websites start at $499, Business websites start at $999, and Ecommerce/Premium websites start at $1,999 (excluding GST).
 
 Q: How fast does techiitfly deliver a website?
 A: Starter websites are guaranteed to go live in 7 days. Business websites take 7–10 days, and Ecommerce sites take 14–21 days.

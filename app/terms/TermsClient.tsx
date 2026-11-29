@@ -310,7 +310,7 @@ export default function TermsClient() {
                               <tr style={{ borderBottom: "1px solid var(--border)" }}>
                                 <td style={{ padding: "12px 16px", color: "var(--text)" }}>Before the Kickoff Date</td>
                                 <td style={{ padding: "12px 16px", color: "var(--muted)" }}>
-                                  Refunded, minus ₹1,000 booking and planning fee
+                                  Refunded, minus $25 booking and planning fee
                                 </td>
                               </tr>
                               <tr style={{ borderBottom: "1px solid var(--border)" }}>

@@ -1,7 +1,7 @@
 ---
 title: "Website Maintenance Checklist: What Your Website Needs After Launch"
 metaTitle: "Website Maintenance Checklist: What Your Site Needs After Launch"
-description: "A simple website maintenance checklist for business owners: security updates, backups, speed checks, content edits and renewals. Plans from ₹2,500 per month."
+description: "A simple website maintenance checklist for business owners: security updates, backups, speed checks, content edits and renewals. Plans from $49 per month."
 date: "2026-11-13"
 updated: "2026-11-13"
 displayUpdated: "November 2026"
@@ -11,7 +11,7 @@ faqs:
   - q: "What is website maintenance?"
     a: "Website maintenance means keeping a website secure, fast and up to date after launch. It includes security updates, backups, speed checks and content edits."
   - q: "How much does website maintenance cost?"
-    a: "At techiitfly, website maintenance costs ₹2,500 per month, excluding GST."
+    a: "At techiitfly, website maintenance costs $49 per month, excluding GST."
   - q: "Is there a long-term contract?"
     a: "No. Maintenance is billed month to month."
 ---
@@ -43,7 +43,7 @@ If you are comfortable with technical updates, you can handle this checklist you
 
 ## What website maintenance costs at techiitfly
 
-Website maintenance at techiitfly starts at ₹2,500 per month, billed month to month, with no long contract. Prices exclude GST. It covers regular security patches, backups, speed checks, fast turnaround for design and text updates, technical support, and domain and hosting care.
+Website maintenance at techiitfly starts at $49 per month, billed month to month, with no long contract. Prices exclude GST. It covers regular security patches, backups, speed checks, fast turnaround for design and text updates, technical support, and domain and hosting care.
 
 Every website we build also includes free support after launch: 7 days for Starter, 30 days for Business and 90 days for Premium. After that, you can continue with the monthly plan or manage the site yourself.
 
@@ -55,7 +55,7 @@ See the full details on our [website maintenance services](/website-maintenance-
 Website maintenance means keeping a website secure, fast and up to date after launch. It includes security updates, backups, speed checks and content edits.
 
 **How much does website maintenance cost?**
-At techiitfly, website maintenance costs ₹2,500 per month, excluding GST.
+At techiitfly, website maintenance costs $49 per month, excluding GST.
 
 **Is there a long-term contract?**
 No. Maintenance is billed month to month.

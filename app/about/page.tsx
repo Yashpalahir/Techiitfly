@@ -79,11 +79,11 @@ const GLANCE_ROWS = [
   },
   {
     label: "Websites from",
-    value: "₹12,999 (excluding GST)",
+    value: "$499 (excluding GST)",
   },
   {
     label: "Mobile apps from",
-    value: "₹99,999 (excluding GST)",
+    value: "$2,999 (excluding GST)",
   },
   {
     label: "Delivery",
@@ -115,7 +115,7 @@ const HOW_WE_WORK_ITEMS = [
   },
   {
     title: "Support after launch.",
-    desc: "Free support for 7, 30 or 90 days depending on the package, then optional website maintenance at ₹2,500 per month.",
+    desc: "Free support for 7, 30 or 90 days depending on the package, then optional website maintenance at $49 per month.",
     hasMaintenanceLink: true,
   },
 ];
@@ -553,7 +553,7 @@ export default function AboutPage() {
                         >
                           website maintenance
                         </Link>{" "}
-                        at ₹2,500 per month.
+                        at $49 per month.
                       </>
                     ) : (
                       item.desc
@@ -606,7 +606,7 @@ export default function AboutPage() {
               >
                 <span style={{ color: "var(--accent)", fontWeight: 700 }}>●</span>
                 <span>
-                  Websites for businesses, from ₹12,999. See our{" "}
+                  Websites for businesses, from $499. See our{" "}
                   <Link
                     href="/pricing"
                     style={{ color: "var(--accent)", textDecoration: "underline", textUnderlineOffset: "3px", fontWeight: 600 }}
@@ -640,7 +640,7 @@ export default function AboutPage() {
                 }}
               >
                 <span style={{ color: "var(--accent)", fontWeight: 700 }}>●</span>
-                <span>Mobile apps, from ₹99,999.</span>
+                <span>Mobile apps, from $2,999.</span>
               </li>
 
               <li

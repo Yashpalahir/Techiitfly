@@ -10,10 +10,10 @@ import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Ecommerce Website Development in Pune | From ₹59,999",
+    absolute: "Ecommerce Website Development in Pune | From $1,999",
   },
   description:
-    "Ecommerce website development company in Pune. Online stores with payment gateway and admin dashboard from ₹59,999, live in 14–21 days. Free 15-minute call.",
+    "Ecommerce website development company in Pune. Online stores with payment gateway and admin dashboard from $1,999, live in 14–21 days. Free 15-minute call.",
   keywords: [
     "ecommerce website development in Pune",
     "ecommerce website development company in Pune",
@@ -25,17 +25,17 @@ export const metadata: Metadata = {
     canonical: "/ecommerce-website-development-pune",
   },
   openGraph: buildOpenGraph({
-    title: "Ecommerce Website Development in Pune | From ₹59,999",
+    title: "Ecommerce Website Development in Pune | From $1,999",
     description:
-      "Ecommerce website development company in Pune. Online stores with payment gateway and admin dashboard from ₹59,999, live in 14–21 days. Free 15-minute call.",
+      "Ecommerce website development company in Pune. Online stores with payment gateway and admin dashboard from $1,999, live in 14–21 days. Free 15-minute call.",
     path: "/ecommerce-website-development-pune",
     image: "/og/industry-pune.png",
     alt: "Ecommerce Website Development in Pune | techiitfly",
   }),
   twitter: buildTwitter({
-    title: "Ecommerce Website Development in Pune | From ₹59,999",
+    title: "Ecommerce Website Development in Pune | From $1,999",
     description:
-      "Ecommerce website development company in Pune. Online stores with payment gateway and admin dashboard from ₹59,999, live in 14–21 days. Free 15-minute call.",
+      "Ecommerce website development company in Pune. Online stores with payment gateway and admin dashboard from $1,999, live in 14–21 days. Free 15-minute call.",
     image: "/og/industry-pune.png",
   }),
 };
@@ -53,13 +53,13 @@ const WHAT_YOU_GET = [
 ];
 
 const COST_ROWS = [
-  { item: "Online store (Premium package)", price: "From ₹59,999", highlight: true },
-  { item: "Extra page", price: "₹1,500 per page" },
-  { item: "Domain + hosting (1 year)", price: "₹4,000" },
-  { item: "Content writing (standard page)", price: "₹800 per page" },
-  { item: "Content writing (home or landing page)", price: "₹2,000 per page" },
-  { item: "AI Search Setup (with a new website)", price: "₹7,999" },
-  { item: "Maintenance", price: "₹2,500 per month" },
+  { item: "Online store (Premium package)", price: "From $1,999", highlight: true },
+  { item: "Extra page", price: "$49 per page" },
+  { item: "Domain + hosting (1 year)", price: "$99" },
+  { item: "Content writing (standard page)", price: "$20 per page" },
+  { item: "Content writing (home or landing page)", price: "$49 per page" },
+  { item: "AI Search Setup (with a new website)", price: "$249" },
+  { item: "Maintenance", price: "$49 per month" },
   { item: "Express delivery", price: "+30%" },
 ];
 
@@ -78,7 +78,7 @@ const WHY_CHOOSE_ITEMS = [
   },
   {
     title: "Support after launch.",
-    desc: "90 days of free support, then optional website maintenance at ₹2,500 per month.",
+    desc: "90 days of free support, then optional website maintenance at $49 per month.",
     hasMaintenanceLink: true,
   },
   {
@@ -114,7 +114,7 @@ const STEPS = [
 const FAQS = [
   {
     q: "How much does an ecommerce website cost in Pune?",
-    a: "Online stores start at ₹59,999 (excluding GST) with the Premium package, which includes a payment gateway, an admin dashboard and advanced SEO. Add-ons such as extra pages, content writing and domain and hosting are priced separately.",
+    a: "Online stores start at $1,999 (excluding GST) with the Premium package, which includes a payment gateway, an admin dashboard and advanced SEO. Add-ons such as extra pages, content writing and domain and hosting are priced separately.",
   },
   {
     q: "How long does it take to build an online store?",
@@ -134,7 +134,7 @@ const FAQS = [
   },
   {
     q: "Do you offer support after launch?",
-    a: "Yes. Premium includes 90 days of free support. After that, you can choose the monthly maintenance plan at ₹2,500 per month.",
+    a: "Yes. Premium includes 90 days of free support. After that, you can choose the monthly maintenance plan at $49 per month.",
   },
   {
     q: "Can you guarantee Google rankings or sales?",
@@ -151,7 +151,7 @@ export default function EcommercePunePage() {
     name: "Ecommerce Website Development",
     serviceType: "Ecommerce Website Development",
     description:
-      "Ecommerce website development company in Pune. Online stores with payment gateway and admin dashboard from ₹59,999, live in 14–21 days. Free 15-minute call.",
+      "Ecommerce website development company in Pune. Online stores with payment gateway and admin dashboard from $1,999, live in 14–21 days. Free 15-minute call.",
     provider: {
       "@type": "ProfessionalService",
       "@id": "https://www.techiitfly.com/#organization",
@@ -169,8 +169,8 @@ export default function EcommercePunePage() {
     offers: {
       "@type": "Offer",
       price: "59999",
-      priceCurrency: "INR",
-      description: "Online store (Premium package) starting at ₹59,999.",
+      priceCurrency: "USD",
+      description: "Online store (Premium package) starting at $1,999.",
       url: `${SITE.siteUrl}/ecommerce-website-development-pune`,
     },
     url: `${SITE.siteUrl}/ecommerce-website-development-pune`,
@@ -282,7 +282,7 @@ export default function EcommercePunePage() {
             }}
           >
             techiitfly is an ecommerce website development company in Pune. We build online stores with a payment
-            gateway, an admin dashboard and advanced SEO, at a fixed price. Online stores start at ₹59,999 (excluding
+            gateway, an admin dashboard and advanced SEO, at a fixed price. Online stores start at $1,999 (excluding
             GST) and go live in 14–21 days.
           </p>
           <p
@@ -330,7 +330,7 @@ export default function EcommercePunePage() {
           </div>
         </section>
 
-        {/* What you get with an online store (Premium package, from ₹59,999) */}
+        {/* What you get with an online store (Premium package, from $1,999) */}
         <section
           style={{
             padding: "70px 24px",
@@ -353,7 +353,7 @@ export default function EcommercePunePage() {
                   marginBottom: "12px",
                 }}
               >
-                What you get with an online store (Premium package, from ₹59,999)
+                What you get with an online store (Premium package, from $1,999)
               </h2>
             </div>
 
@@ -405,7 +405,7 @@ export default function EcommercePunePage() {
                       marginTop: "10px",
                     }}
                   >
-                    From ₹59,999{" "}
+                    From $1,999{" "}
                     <span
                       style={{
                         fontFamily: "var(--font-geist-sans)",
@@ -587,7 +587,7 @@ export default function EcommercePunePage() {
                 margin: 0,
               }}
             >
-              All prices are in INR and exclude GST. Every project gets a fixed price after a free 15-minute call. See
+              All prices are in US dollars (USD). Every project gets a fixed price after a free 15-minute call. See
               the full{" "}
               <Link
                 href="/pricing"
@@ -737,7 +737,7 @@ export default function EcommercePunePage() {
                         >
                           website maintenance
                         </Link>{" "}
-                        at ₹2,500 per month.
+                        at $49 per month.
                       </>
                     ) : item.hasProductLinks ? (
                       <>
