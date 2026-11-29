@@ -432,7 +432,7 @@ export default function WebsitesLandingClient() {
                 marginTop: "8px",
               }}
             >
-              Transparent rates in INR. No hidden maintenance locks.
+              Transparent rates in USD. No hidden maintenance locks.
             </p>
           </div>
 

@@ -9,7 +9,7 @@ import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Website Cost in India (2026): Prices from ₹12,999",
+    absolute: "Website Cost in India (2026): Prices from $499",
   },
   description:
     "How much does a website cost in India? See fixed prices for Starter, Business and Premium websites, add-ons, and what changes the price. Get a quote in 24 hours.",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     canonical: "/website-cost-india",
   },
   openGraph: buildOpenGraph({
-    title: "Website Cost in India (2026): Prices from ₹12,999 | techiitfly",
+    title: "Website Cost in India (2026): Prices from $499 | techiitfly",
     description:
       "How much does a website cost in India? See fixed prices for Starter, Business and Premium websites, add-ons, and what changes the price. Get a quote in 24 hours.",
     path: "/website-cost-india",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     alt: "Website Cost in India (2026) — techiitfly",
   }),
   twitter: buildTwitter({
-    title: "Website Cost in India (2026): Prices from ₹12,999 | techiitfly",
+    title: "Website Cost in India (2026): Prices from $499 | techiitfly",
     description:
       "How much does a website cost in India? See fixed prices for Starter, Business and Premium websites, add-ons, and what changes the price. Get a quote in 24 hours.",
     image: "/og/pricing.png",
@@ -41,15 +41,15 @@ export const metadata: Metadata = {
 const FAQ_ITEMS = [
   {
     q: "How much does a website cost in India?",
-    a: "At techiitfly, a Starter website starts at ₹12,999, a Business website at ₹29,999 and a Premium website or online store at ₹59,999. Prices exclude GST.",
+    a: "At techiitfly, a Starter website starts at $499, a Business website at $999 and a Premium website or online store at $1,999. Prices exclude GST.",
   },
   {
     q: "How much does a 5-page website cost?",
-    a: "A 5-page Starter website starts at ₹12,999 and goes live in 7 days after we receive your content.",
+    a: "A 5-page Starter website starts at $499 and goes live in 7 days after we receive your content.",
   },
   {
     q: "Are domain and hosting included?",
-    a: "No. Domain and hosting are an add-on at ₹4,000 for one year. You can also buy them yourself.",
+    a: "No. Domain and hosting are an add-on at $99 for one year. You can also buy them yourself.",
   },
   {
     q: "Do I pay everything upfront?",
@@ -57,7 +57,7 @@ const FAQ_ITEMS = [
   },
   {
     q: "What does website maintenance cost?",
-    a: "Maintenance is ₹2,500 per month. It covers security updates, backups, speed checks and content edits. Every package also includes free support after launch: 7 days for Starter, 30 days for Business and 90 days for Premium.",
+    a: "Maintenance is $49 per month. It covers security updates, backups, speed checks and content edits. Every package also includes free support after launch: 7 days for Starter, 30 days for Business and 90 days for Premium.",
   },
   {
     q: "Do I own my website?",
@@ -75,7 +75,7 @@ export default function WebsiteCostIndiaPage() {
   const webPageJsonLd = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    name: "Website Cost in India (2026): Prices from ₹12,999 | techiitfly",
+    name: "Website Cost in India (2026): Prices from $499 | techiitfly",
     description:
       "How much does a website cost in India? See fixed prices for Starter, Business and Premium websites, add-ons, and what changes the price. Get a quote in 24 hours.",
     url: `${SITE.siteUrl}/website-cost-india`,
@@ -116,7 +116,7 @@ export default function WebsiteCostIndiaPage() {
         name: "How much does a website cost in India?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "At techiitfly, a Starter website starts at ₹12,999, a Business website at ₹29,999 and a Premium website or online store at ₹59,999. Prices exclude GST.",
+          text: "At techiitfly, a Starter website starts at $499, a Business website at $999 and a Premium website or online store at $1,999. Prices exclude GST.",
         },
       },
       {
@@ -124,7 +124,7 @@ export default function WebsiteCostIndiaPage() {
         name: "How much does a 5-page website cost?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "A 5-page Starter website starts at ₹12,999 and goes live in 7 days after we receive your content.",
+          text: "A 5-page Starter website starts at $499 and goes live in 7 days after we receive your content.",
         },
       },
       {
@@ -132,7 +132,7 @@ export default function WebsiteCostIndiaPage() {
         name: "Are domain and hosting included?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "No. Domain and hosting are an add-on at ₹4,000 for one year. You can also buy them yourself.",
+          text: "No. Domain and hosting are an add-on at $99 for one year. You can also buy them yourself.",
         },
       },
       {
@@ -140,7 +140,7 @@ export default function WebsiteCostIndiaPage() {
         name: "What does website maintenance cost?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Maintenance is ₹2,500 per month and covers security updates, backups, speed checks and content edits.",
+          text: "Maintenance is $49 per month and covers security updates, backups, speed checks and content edits.",
         },
       },
       {
@@ -210,7 +210,7 @@ export default function WebsiteCostIndiaPage() {
               marginBottom: "24px",
             }}
           >
-            Website Cost in India (2026): Fixed Prices from ₹12,999
+            Website Cost in India (2026): Fixed Prices from $499
           </h1>
 
           <p
@@ -222,7 +222,7 @@ export default function WebsiteCostIndiaPage() {
               marginBottom: "16px",
             }}
           >
-            A business website in India costs from ₹12,999 for a 5-page Starter site, from ₹29,999 for a custom 10-page Business site, and from ₹59,999 for an online store or booking platform. Prices exclude GST. The final cost depends on the number of pages, how custom the design is, and what features you need.
+            A business website in India costs from $499 for a 5-page Starter site, from $999 for a custom 10-page Business site, and from $1,999 for an online store or booking platform. Prices exclude GST. The final cost depends on the number of pages, how custom the design is, and what features you need.
           </p>
 
           <p
@@ -302,7 +302,7 @@ export default function WebsiteCostIndiaPage() {
                 <tbody>
                   <tr style={{ borderBottom: "1px solid var(--border)" }}>
                     <td style={{ padding: "16px 20px", fontWeight: 700, color: "var(--text)" }}>Starter</td>
-                    <td style={{ padding: "16px 20px", fontWeight: 600, color: "var(--accent)" }}>₹12,999</td>
+                    <td style={{ padding: "16px 20px", fontWeight: 600, color: "var(--accent)" }}>$499</td>
                     <td style={{ padding: "16px 20px", color: "var(--muted)", lineHeight: 1.5 }}>
                       New or small businesses that need a clean online presence
                     </td>
@@ -310,7 +310,7 @@ export default function WebsiteCostIndiaPage() {
                   </tr>
                   <tr style={{ borderBottom: "1px solid var(--border)" }}>
                     <td style={{ padding: "16px 20px", fontWeight: 700, color: "var(--text)" }}>Business</td>
-                    <td style={{ padding: "16px 20px", fontWeight: 600, color: "var(--accent)" }}>₹29,999</td>
+                    <td style={{ padding: "16px 20px", fontWeight: 600, color: "var(--accent)" }}>$999</td>
                     <td style={{ padding: "16px 20px", color: "var(--muted)", lineHeight: 1.5 }}>
                       Companies that want a custom look and Google visibility
                     </td>
@@ -318,7 +318,7 @@ export default function WebsiteCostIndiaPage() {
                   </tr>
                   <tr style={{ borderBottom: "1px solid var(--border)" }}>
                     <td style={{ padding: "16px 20px", fontWeight: 700, color: "var(--text)" }}>Premium</td>
-                    <td style={{ padding: "16px 20px", fontWeight: 600, color: "var(--accent)" }}>₹59,999</td>
+                    <td style={{ padding: "16px 20px", fontWeight: 600, color: "var(--accent)" }}>$1,999</td>
                     <td style={{ padding: "16px 20px", color: "var(--muted)", lineHeight: 1.5 }}>
                       Online stores, booking systems and custom web platforms
                     </td>
@@ -326,7 +326,7 @@ export default function WebsiteCostIndiaPage() {
                   </tr>
                   <tr>
                     <td style={{ padding: "16px 20px", fontWeight: 700, color: "var(--text)" }}>Mobile app</td>
-                    <td style={{ padding: "16px 20px", fontWeight: 600, color: "var(--accent)" }}>₹99,999</td>
+                    <td style={{ padding: "16px 20px", fontWeight: 600, color: "var(--accent)" }}>$2,999</td>
                     <td style={{ padding: "16px 20px", color: "var(--muted)", lineHeight: 1.5 }}>
                       iOS and Android apps built from one codebase
                     </td>
@@ -337,7 +337,7 @@ export default function WebsiteCostIndiaPage() {
             </div>
 
             <p style={{ fontFamily: "var(--font-geist-sans)", fontSize: "0.9rem", color: "var(--muted)", margin: 0 }}>
-              All prices are in INR and exclude GST.
+              All prices are in US dollars (USD).
             </p>
           </section>
 
@@ -397,7 +397,7 @@ export default function WebsiteCostIndiaPage() {
                     }}
                   >
                     Starter
-                    <span className="sr-only"> (from ₹12,999)</span>
+                    <span className="sr-only"> (from $499)</span>
                   </h3>
                   <div
                     style={{
@@ -427,7 +427,7 @@ export default function WebsiteCostIndiaPage() {
                         lineHeight: 1,
                       }}
                     >
-                      ₹12,999
+                      $499
                     </span>
                   </div>
                 </div>
@@ -553,7 +553,7 @@ export default function WebsiteCostIndiaPage() {
                     }}
                   >
                     Business
-                    <span className="sr-only"> (from ₹29,999)</span>
+                    <span className="sr-only"> (from $999)</span>
                   </h3>
                   <div
                     style={{
@@ -583,7 +583,7 @@ export default function WebsiteCostIndiaPage() {
                         lineHeight: 1,
                       }}
                     >
-                      ₹29,999
+                      $999
                     </span>
                   </div>
                 </div>
@@ -688,7 +688,7 @@ export default function WebsiteCostIndiaPage() {
                     }}
                   >
                     Premium
-                    <span className="sr-only"> (from ₹59,999)</span>
+                    <span className="sr-only"> (from $1,999)</span>
                   </h3>
                   <div
                     style={{
@@ -718,7 +718,7 @@ export default function WebsiteCostIndiaPage() {
                         lineHeight: 1,
                       }}
                     >
-                      ₹59,999
+                      $1,999
                     </span>
                   </div>
                 </div>
@@ -835,43 +835,43 @@ export default function WebsiteCostIndiaPage() {
                 <tbody>
                   <tr style={{ borderBottom: "1px solid var(--border)" }}>
                     <td style={{ padding: "14px 20px", color: "var(--text)" }}>Extra page</td>
-                    <td style={{ padding: "14px 20px", fontWeight: 600, color: "var(--accent)" }}>₹1,500</td>
+                    <td style={{ padding: "14px 20px", fontWeight: 600, color: "var(--accent)" }}>$49</td>
                   </tr>
                   <tr style={{ borderBottom: "1px solid var(--border)" }}>
                     <td style={{ padding: "14px 20px", color: "var(--text)" }}>Basic logo (2 concepts, 1 revision)</td>
-                    <td style={{ padding: "14px 20px", fontWeight: 600, color: "var(--accent)" }}>₹3,000</td>
+                    <td style={{ padding: "14px 20px", fontWeight: 600, color: "var(--accent)" }}>$79</td>
                   </tr>
                   <tr style={{ borderBottom: "1px solid var(--border)" }}>
                     <td style={{ padding: "14px 20px", color: "var(--text)" }}>Domain + hosting (1 year)</td>
-                    <td style={{ padding: "14px 20px", fontWeight: 600, color: "var(--accent)" }}>₹4,000</td>
+                    <td style={{ padding: "14px 20px", fontWeight: 600, color: "var(--accent)" }}>$99</td>
                   </tr>
                   <tr style={{ borderBottom: "1px solid var(--border)" }}>
                     <td style={{ padding: "14px 20px", color: "var(--text)" }}>Business email</td>
                     <td style={{ padding: "14px 20px", fontWeight: 600, color: "var(--accent)" }}>
-                      ₹1,500 per mailbox per year
+                      $25 per mailbox per year
                     </td>
                   </tr>
                   <tr style={{ borderBottom: "1px solid var(--border)" }}>
                     <td style={{ padding: "14px 20px", color: "var(--text)" }}>Website maintenance</td>
                     <td style={{ padding: "14px 20px", fontWeight: 600, color: "var(--accent)" }}>
-                      ₹2,500 per month
+                      $49 per month
                     </td>
                   </tr>
                   <tr style={{ borderBottom: "1px solid var(--border)" }}>
                     <td style={{ padding: "14px 20px", color: "var(--text)" }}>Content writing (standard page)</td>
                     <td style={{ padding: "14px 20px", fontWeight: 600, color: "var(--accent)" }}>
-                      ₹800 per page
+                      $20 per page
                     </td>
                   </tr>
                   <tr style={{ borderBottom: "1px solid var(--border)" }}>
                     <td style={{ padding: "14px 20px", color: "var(--text)" }}>Content writing (home or landing page)</td>
                     <td style={{ padding: "14px 20px", fontWeight: 600, color: "var(--accent)" }}>
-                      ₹2,000 per page
+                      $49 per page
                     </td>
                   </tr>
                   <tr style={{ borderBottom: "1px solid var(--border)" }}>
                     <td style={{ padding: "14px 20px", color: "var(--text)" }}>AI Search Setup (with a new website)</td>
-                    <td style={{ padding: "14px 20px", fontWeight: 600, color: "var(--accent)" }}>₹7,999</td>
+                    <td style={{ padding: "14px 20px", fontWeight: 600, color: "var(--accent)" }}>$249</td>
                   </tr>
                   <tr>
                     <td style={{ padding: "14px 20px", color: "var(--text)" }}>Express delivery</td>

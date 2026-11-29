@@ -178,7 +178,7 @@ export default function PayClient() {
             <tbody>
               <tr style={{ borderBottom: "1px solid var(--border)" }}>
                 <td style={{ padding: "10px 14px", color: "var(--text)" }}>Before kickoff</td>
-                <td style={{ padding: "10px 14px", color: "var(--muted)" }}>Refunded minus ₹1,000</td>
+                <td style={{ padding: "10px 14px", color: "var(--muted)" }}>Refunded minus $25</td>
               </tr>
               <tr style={{ borderBottom: "1px solid var(--border)" }}>
                 <td style={{ padding: "10px 14px", color: "var(--text)" }}>After kickoff, before design preview</td>
@@ -496,7 +496,7 @@ export default function PayClient() {
         }}
       >
         <span style={{ color: "var(--accent)", fontSize: "1rem" }}>🔒</span>
-        <span>Payments are processed securely by Razorpay. We never see your card, UPI or bank details.</span>
+        <span>Payments are processed securely by Razorpay. Until USD payments are switched on, your card is charged the equivalent amount in Indian rupees (INR) at today's rate. We never see your card, UPI or bank details.</span>
       </div>
 
       {/* Policy Modals */}
@@ -520,7 +520,7 @@ export default function PayClient() {
               <strong>Payment:</strong> 50% advance to start, 50% on delivery before launch or handover.
             </li>
             <li>
-              <strong>Cancellation:</strong> Refunded minus ₹1,000 before kickoff; 50% refunded before design preview;
+              <strong>Cancellation:</strong> Refunded minus $25 before kickoff; 50% refunded before design preview;
               advance not refundable after preview is shared.
             </li>
           </ul>
@@ -556,7 +556,7 @@ export default function PayClient() {
               <tbody>
                 <tr style={{ borderBottom: "1px solid var(--border)" }}>
                   <td style={{ padding: "10px 14px" }}>Before the Kickoff Date</td>
-                  <td style={{ padding: "10px 14px" }}>Refunded, minus ₹1,000 booking and planning fee</td>
+                  <td style={{ padding: "10px 14px" }}>Refunded, minus $25 booking and planning fee</td>
                 </tr>
                 <tr style={{ borderBottom: "1px solid var(--border)" }}>
                   <td style={{ padding: "10px 14px" }}>After Kickoff, before design preview</td>

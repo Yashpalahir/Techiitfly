@@ -900,7 +900,7 @@ export const MEET_COMPARISON_BASE_ROWS: MeetComparisonRow[] = [
     feature: "Price",
     googleMeet: "Free plan with limits; paid plans",
     zoom: "Free plan with limits; paid plans",
-    mathsyMeet: "Flat ₹999/month per tutor",
+    mathsyMeet: "Flat $15/month per tutor",
   },
 ];
 

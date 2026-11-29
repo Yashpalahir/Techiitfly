@@ -15,7 +15,7 @@ export default function PaymentSuccessClient() {
   useEffect(() => {
     trackEvent("purchase", "payment_success_page", {
       value: amount || 0,
-      currency: "INR",
+      currency: "USD",
       transaction_id: paymentId || `TXN_${Date.now()}`,
       item_name: "Website Booking Advance",
     });

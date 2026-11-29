@@ -73,7 +73,7 @@ export function getLegalText(): {
       title: "Our services and scope",
       paragraphs: [
         `3.1 We provide website design and development, and other services listed on the Website or in a quote.`,
-        `3.2 Prices on the Website are starting prices in INR, excluding GST. Your final price is the one in your written quote.`,
+        `3.2 Prices on the Website are starting prices in US dollars (USD). Your final price is the one in your written quote.`,
         `3.3 Before work starts, we agree the Scope in writing (by email, WhatsApp or a signed quote). Only items written in the Scope are included.`,
         `3.4 Anything outside the Scope, such as extra pages, new features or a blog, is a change request. It is quoted separately and may change the timeline.`,
         `3.5 You can book a package slot online by paying a booking advance. The final price and Scope are confirmed in writing before the Kickoff Date, and the advance is adjusted against your final invoice. If we cannot agree the Scope, we refund the advance in full.`,
@@ -92,7 +92,7 @@ export function getLegalText(): {
         `• a third party (domain registrar, hosting, DNS, payment gateway) delays a step we cannot control;`,
         `• an event under Section 18 (force majeure) applies.`,
         `4.4 Not covered. The guarantee does not apply to: websites over 5 pages; Business and Premium packages (their timelines are estimates); change requests; online payments, login areas, blogs or custom tools; or Projects where you ask us to delay Launch.`,
-        `4.5 Remedy. If we miss the guaranteed date for reasons within our control, you receive the first 3 months of website maintenance free (worth ₹2,500 per month as listed on our pricing page). This is your only remedy for a missed date. It is not a refund and cannot be exchanged for cash.`,
+        `4.5 Remedy. If we miss the guaranteed date for reasons within our control, you receive the first 3 months of website maintenance free (worth $49 per month as listed on our pricing page). This is your only remedy for a missed date. It is not a refund and cannot be exchanged for cash.`,
         `4.6 Capacity. We start a limited number of 7-day projects each week. Your Kickoff Date depends on available slots, which we confirm in writing.`,
       ],
     },
@@ -148,7 +148,7 @@ export function getLegalText(): {
       title: "Cancellation and refunds",
       paragraphs: [
         `Table of Advance Refund Terms:`,
-        `• Before the Kickoff Date: Refunded, minus ₹1,000 booking and planning fee`,
+        `• Before the Kickoff Date: Refunded, minus $25 booking and planning fee`,
         `• After Kickoff, before the design preview: 50% of the advance refunded`,
         `• After the design preview is shared: Advance not refundable`,
         `• After Launch or handover: No refund; the balance is due`,
@@ -276,7 +276,7 @@ export function getLegalText(): {
     refundPolicy: {
       title: "Refund & Cancellation Policy",
       table: [
-        { when: "Before the Kickoff Date", outcome: "Refunded, minus ₹1,000 booking and planning fee" },
+        { when: "Before the Kickoff Date", outcome: "Refunded, minus $25 booking and planning fee" },
         { when: "After Kickoff, before the design preview", outcome: "50% of the advance refunded" },
         { when: "After the design preview is shared", outcome: "Advance not refundable" },
         { when: "After Launch or handover", outcome: "No refund; the balance is due" },

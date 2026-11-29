@@ -8,7 +8,7 @@ import { getPageDate } from "@/content/dates";
 import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
 
 export const metadata: Metadata = {
-  title: "Websites for Gyms & Fitness Centers | From ₹12,999",
+  title: "Websites for Gyms & Fitness Centers | From $499",
   description:
     "Website development for gyms, fitness clubs and CrossFit boxes in Pune & India. Membership pricing tables, trainer profiles, class schedules and 1-tap WhatsApp free trial bookings. Live in 7 days.",
   keywords: [
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     canonical: "/websites-for-gyms",
   },
   openGraph: buildOpenGraph({
-    title: "Websites for Gyms & Fitness Centers | From ₹12,999",
+    title: "Websites for Gyms & Fitness Centers | From $499",
     description:
       "Website development for gyms, fitness clubs and CrossFit boxes in Pune & India. Membership pricing tables, trainer profiles, class schedules and 1-tap WhatsApp free trial bookings. Live in 7 days.",
     path: "/websites-for-gyms",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     alt: "Websites for Gyms & Fitness Centers | techiitfly",
   }),
   twitter: buildTwitter({
-    title: "Websites for Gyms & Fitness Centers | From ₹12,999",
+    title: "Websites for Gyms & Fitness Centers | From $499",
     description:
       "Website development for gyms, fitness clubs and CrossFit boxes in Pune & India. Membership pricing tables, trainer profiles, class schedules and 1-tap WhatsApp free trial bookings. Live in 7 days.",
     image: "/og/pricing.png",
@@ -113,7 +113,7 @@ const GYM_FEATURES = [
 const PACKAGES = [
   {
     name: "Starter Gym Website",
-    price: "₹12,999",
+    price: "$499",
     timeline: "Live in 7 days",
     badge: "ESSENTIAL",
     desc: "Perfect for single-location gyms, personal training studios, and CrossFit boxes getting their first professional presence.",
@@ -129,7 +129,7 @@ const PACKAGES = [
   },
   {
     name: "Business Gym Website",
-    price: "₹29,999",
+    price: "$999",
     timeline: "Live in 7–10 days",
     badge: "MOST POPULAR",
     desc: "For established gyms, multi-sport fitness clubs, and premium health clubs wanting to dominate local search.",
@@ -145,7 +145,7 @@ const PACKAGES = [
   },
   {
     name: "Premium / Franchise Gym",
-    price: "₹59,999",
+    price: "$1,999",
     timeline: "Live in 14–21 days",
     badge: "ADVANCED",
     desc: "For gym chains, multi-branch fitness franchises, or clubs requiring online membership renewal and payments.",
@@ -187,9 +187,9 @@ export default function WebsitesForGymsPage() {
       "Specialized website development for gyms, fitness clubs, CrossFit boxes, and personal trainers with membership pricing tables, class schedules, and WhatsApp booking.",
     offers: {
       "@type": "Offer",
-      price: "12999",
-      priceCurrency: "INR",
-      description: "Starter gym website package live in 7 days starting at ₹12,999 (excluding GST).",
+      price: "499",
+      priceCurrency: "USD",
+      description: "Starter gym website package live in 7 days starting at $499 (excluding GST).",
     },
     url: `${SITE.siteUrl}/websites-for-gyms`,
     dateModified: pageDate.iso,
@@ -316,7 +316,7 @@ export default function WebsitesForGymsPage() {
           >
             techiitfly builds fast, mobile-friendly websites for gyms, CrossFit boxes, and fitness clubs.
             Showcase membership plans, batch timetables, certified trainers, and convert local fitness seekers
-            with 1-tap WhatsApp free trial passes. Fixed prices from ₹12,999, live in 7 days.
+            with 1-tap WhatsApp free trial passes. Fixed prices from $499, live in 7 days.
           </p>
 
           <p

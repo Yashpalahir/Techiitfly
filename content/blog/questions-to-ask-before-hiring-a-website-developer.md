@@ -43,15 +43,15 @@ Our prices are fixed and exclude GST.
 
 | Package | Starting price | Live in |
 |---|---|---|
-| Starter | ₹12,999 | 7 days |
-| Business | ₹29,999 | 7–10 days |
-| Premium | ₹59,999 | 14–21 days |
+| Starter | $499 | 7 days |
+| Business | $999 | 7–10 days |
+| Premium | $1,999 | 14–21 days |
 
 - **Ownership:** after the final payment, the complete code, assets and design files are yours.
 - **Payment:** 50% to start and 50% on delivery.
 - **Revisions:** 1 round for Starter, and 2 rounds for Business and Premium.
-- **Support after launch:** free for 7 days (Starter), 30 days (Business) or 90 days (Premium). After that, maintenance is ₹2,500 per month.
-- **Domain and hosting:** available as an add-on at ₹4,000 for one year.
+- **Support after launch:** free for 7 days (Starter), 30 days (Business) or 90 days (Premium). After that, maintenance is $49 per month.
+- **Domain and hosting:** available as an add-on at $99 for one year.
 
 For the full breakdown, add-on prices and FAQs, read our guide to [website cost in India](/website-cost-india) or see the [pricing page](/pricing).
 

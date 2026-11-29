@@ -731,7 +731,7 @@ export default function PricingClient() {
               lineHeight: 1.6,
             }}
           >
-            Prices in INR, excluding GST. Fixed-price quotes and guaranteed delivery with no hidden fees.
+            Prices in USD. Fixed-price quotes and guaranteed delivery with no hidden fees.
           </motion.p>
 
           <p
@@ -939,7 +939,7 @@ export default function PricingClient() {
                           {/* Price */}
                           <div style={{ display: "flex", alignItems: "baseline", gap: "6px", marginBottom: "20px" }}>
                             <span style={{ fontFamily: "var(--font-geist-mono)", fontSize: "2.1rem", fontWeight: 800, color: "var(--text)", lineHeight: 1 }}>
-                              ₹{plan.price.toLocaleString("en-IN")}
+                              ${plan.price.toLocaleString("en-US")}
                             </span>
                             <span style={{ fontFamily: "var(--font-geist-sans)", fontSize: "0.85rem", color: "var(--muted)" }}>
                               one-time
@@ -1110,7 +1110,7 @@ export default function PricingClient() {
                           {/* Price */}
                           <div style={{ display: "flex", alignItems: "baseline", gap: "6px", marginBottom: "20px" }}>
                             <span style={{ fontFamily: "var(--font-geist-mono)", fontSize: "2.1rem", fontWeight: 800, color: "var(--text)", lineHeight: 1 }}>
-                              ₹{plan.monthly.toLocaleString("en-IN")}
+                              ${plan.monthly.toLocaleString("en-US")}
                             </span>
                             <span style={{ fontFamily: "var(--font-geist-sans)", fontSize: "0.85rem", color: "var(--muted)" }}>
                               / month
@@ -1231,7 +1231,7 @@ export default function PricingClient() {
                       .
                     </p>
                     <p style={{ margin: 0, fontFamily: "var(--font-geist-mono)", fontSize: "0.8rem" }}>
-                      Prices in INR, excluding GST.
+                      Prices in USD.
                     </p>
                   </div>
                 </div>

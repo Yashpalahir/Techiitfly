@@ -235,7 +235,7 @@ export default function EcommerceScrollBackdrop({
               fontSize="10"
               fontWeight="bold"
             >
-              STORE ONLINE · ₹ SALE
+              STORE ONLINE · $ SALE
             </text>
 
             {/* Product Card 1 */}
@@ -273,7 +273,7 @@ export default function EcommerceScrollBackdrop({
             <polygon points="181,106 172,122 190,122" fill="#10B981" opacity="0.4" />
             <rect x="142" y="140" width="78" height="16" rx="4" fill="#F59E0B" fillOpacity="0.8" />
             <text x="156" y="152" fill="#0e0d0b" fontFamily="sans-serif" fontSize="8" fontWeight="bold">
-              BUY ₹
+              BUY $
             </text>
 
             {/* Screen Emission Beacon / Order Outflow Node */}
@@ -414,7 +414,7 @@ export default function EcommerceScrollBackdrop({
         🛍️
       </span>
       <span className={`${styles.floatingIcon} ${styles.icon2}`} aria-hidden="true">
-        ₹
+        $
       </span>
       <span className={`${styles.floatingIcon} ${styles.icon3}`} aria-hidden="true">
         📦
