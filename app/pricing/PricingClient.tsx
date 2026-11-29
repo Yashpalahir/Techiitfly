@@ -38,6 +38,8 @@ import {
   Plan,
   APP_PLANS,
   IT_PLANS,
+  CHATBOT_PLANS,
+  AI_PLATFORM_PLANS,
   ADDONS,
   PRICING_CONFIG,
   PRICING_FAQS,
@@ -83,18 +85,22 @@ const STEPS: { title: string; desc: React.ReactNode }[] = [
 
 const FAQS = PRICING_FAQS;
 
-type Tab = "web" | "seo" | "app" | "meet" | "it";
+type Tab = "web" | "chat" | "aiplat" | "seo" | "app" | "meet" | "it";
 
 const TABS: { id: Tab; label: string }[] = [
   { id: "web", label: "Websites" },
+  { id: "chat", label: "AI Chatbots" },
+  { id: "aiplat", label: "AI Platforms" },
   { id: "seo", label: "SEO & AI Search" },
   ...(SITE.showAppServices ? [{ id: "app" as Tab, label: "Mobile Apps" }] : []),
   { id: "meet", label: "Mathsy Meet" },
   ...(SITE.showItServices ? [{ id: "it" as Tab, label: "Managed IT" }] : []),
 ];
 
-const PLAN_MAP: Record<"web" | "app" | "it", Plan[]> = {
+const PLAN_MAP: Record<"web" | "chat" | "aiplat" | "app" | "it", Plan[]> = {
   web: getWebPlans(),
+  chat: CHATBOT_PLANS,
+  aiplat: AI_PLATFORM_PLANS,
   app: APP_PLANS,
   it: IT_PLANS,
 };
@@ -605,6 +611,10 @@ export default function PricingClient() {
         setActiveTab("meet");
       } else if (h === "#apps" || h === "#app" || h === "#mobile-apps") {
         setActiveTab("app");
+      } else if (h === "#chatbots" || h === "#ai-chatbots") {
+        setActiveTab("chat");
+      } else if (h === "#ai-platforms") {
+        setActiveTab("aiplat");
       } else if (h === "#web" || h === "#websites") {
         setActiveTab("web");
       }
@@ -621,6 +631,8 @@ export default function PricingClient() {
       if (tabId === "seo") targetHash = "#seo";
       else if (tabId === "app") targetHash = "#apps";
       else if (tabId === "meet") targetHash = "#meet";
+      else if (tabId === "chat") targetHash = "#chatbots";
+      else if (tabId === "aiplat") targetHash = "#ai-platforms";
       if (window.location.hash !== targetHash) {
         if (targetHash) {
           window.history.replaceState(null, "", targetHash);
