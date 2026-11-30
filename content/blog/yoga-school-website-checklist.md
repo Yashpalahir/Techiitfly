@@ -87,7 +87,7 @@ Add a privacy policy and, where your visitors' country requires it, a cookie not
 
 ## How we can help
 
-At techiitfly, we build fast, mobile-first websites for yoga schools, teacher trainings and retreats. We have worked on yoga projects including [YogaGarhi](/work/yogagarhi) and [Yogic Path](/work/yogicpath). You can read more on our [websites for yoga schools](/websites-for-yoga-schools) page, see current [pricing](/pricing) (websites start from ₹12,999), or [contact us](/contact) to talk through what your school needs.
+At techiitfly, we build fast, mobile-first websites for yoga schools, teacher trainings and retreats. We have worked on yoga projects including [YogaGarhi](/work/yogagarhi) and [Yogic Path](/work/yogicpath). You can read more on our [websites for yoga schools](/websites-for-yoga-schools) page, see current [pricing](/pricing) (websites start from $499), or [contact us](/contact) to talk through what your school needs.
 
 ## FAQ
 

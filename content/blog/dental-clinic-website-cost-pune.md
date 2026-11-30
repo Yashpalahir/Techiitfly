@@ -11,7 +11,7 @@ If you run a dental clinic in Pune and you are thinking about a website, the fir
 
 ## The short answer
 
-A simple, well-built clinic website does not need to be expensive. At techiitfly, our websites start from ₹12,999 with a fixed price, so you know the cost before work begins. More pages, custom features or extra services can raise the price. The sections below explain why.
+A simple, well-built clinic website does not need to be expensive. At techiitfly, our websites start from $499 with a fixed price, so you know the cost before work begins. More pages, custom features or extra services can raise the price. The sections below explain why.
 
 ## What affects the cost of a dental clinic website
 
@@ -72,7 +72,7 @@ Not sure what your clinic needs? [Contact us](/contact) with your clinic's name 
 ## FAQ
 
 **How much does a dental clinic website cost in Pune?**
-It depends on the number of pages, design and features. At techiitfly, websites start from ₹12,999 at a fixed price. A larger site with extra features will cost more, and a good agency will give you an itemised quote.
+It depends on the number of pages, design and features. At techiitfly, websites start from $499 at a fixed price. A larger site with extra features will cost more, and a good agency will give you an itemised quote.
 
 **How long does it take to build a clinic website?**
 A standard clinic website can be ready in about a week when you share your content and photos on time. Bigger projects take longer.

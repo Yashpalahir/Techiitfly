@@ -12,10 +12,10 @@ import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Web Design & Development Company in Pune | From ₹12,999",
+    absolute: "Web Design & Development Company in Pune | From $499",
   },
   description:
-    "Web design and development company in Pune. Fixed-price websites live in 7 days, from ₹12,999. Free 15-minute consultation. Get a quote today.",
+    "Web design and development company in Pune. Fixed-price websites live in 7 days, from $499. Free 15-minute consultation. Get a quote today.",
   keywords: [
     "web design company in Pune",
     "website designer in Pune",
@@ -28,17 +28,17 @@ export const metadata: Metadata = {
     canonical: "/website-development-pune",
   },
   openGraph: buildOpenGraph({
-    title: "Web Design & Development Company in Pune | From ₹12,999",
+    title: "Web Design & Development Company in Pune | From $499",
     description:
-      "Web design and development company in Pune. Fixed-price websites live in 7 days, from ₹12,999. Free 15-minute consultation. Get a quote today.",
+      "Web design and development company in Pune. Fixed-price websites live in 7 days, from $499. Free 15-minute consultation. Get a quote today.",
     path: "/website-development-pune",
     image: "/og/industry-pune.png",
     alt: "Web Design & Development Company in Pune | techiitfly",
   }),
   twitter: buildTwitter({
-    title: "Web Design & Development Company in Pune | From ₹12,999",
+    title: "Web Design & Development Company in Pune | From $499",
     description:
-      "Web design and development company in Pune. Fixed-price websites live in 7 days, from ₹12,999. Free 15-minute consultation. Get a quote today.",
+      "Web design and development company in Pune. Fixed-price websites live in 7 days, from $499. Free 15-minute consultation. Get a quote today.",
     image: "/og/industry-pune.png",
   }),
 };
@@ -47,7 +47,7 @@ const PACKAGES = [
   {
     id: "starter",
     name: "Starter",
-    price: "₹12,999",
+    price: "$499",
     badge: "Live in 7 days",
     badgeColor: "var(--accent)",
     summary: "up to 5 pages, template-based design, contact form and WhatsApp button, basic SEO setup.",
@@ -62,7 +62,7 @@ const PACKAGES = [
   {
     id: "business",
     name: "Business",
-    price: "₹29,999",
+    price: "$999",
     badge: "Live in 7–10 days",
     badgeColor: "var(--accent)",
     summary: "up to 10 pages, custom design, admin panel to edit content, Google Analytics and Maps.",
@@ -77,7 +77,7 @@ const PACKAGES = [
   {
     id: "premium",
     name: "Premium",
-    price: "₹59,999",
+    price: "$1,999",
     badge: "Live in 14–21 days",
     badgeColor: "var(--accent)",
     summary: "15+ pages or an online store, payment gateway or booking, advanced SEO.",
@@ -110,7 +110,7 @@ const WHY_CHOOSE_ITEMS = [
   },
   {
     title: "Support after launch.",
-    desc: "Free support for 7, 30 or 90 days depending on the package, then optional website maintenance at ₹2,500 per month.",
+    desc: "Free support for 7, 30 or 90 days depending on the package, then optional website maintenance at $49 per month.",
     hasMaintenanceLink: true,
   },
 ];
@@ -141,7 +141,7 @@ const STEPS = [
 const FAQS = [
   {
     q: "How much does a website cost in Pune?",
-    a: "Websites start at ₹12,999 for a 5-page Starter site, ₹29,999 for a Business site and ₹59,999 for a Premium site or online store. Prices exclude GST.",
+    a: "Websites start at $499 for a 5-page Starter site, $999 for a Business site and $1,999 for a Premium site or online store. Prices exclude GST.",
   },
   {
     q: "How long does it take to build a website?",
@@ -157,7 +157,7 @@ const FAQS = [
   },
   {
     q: "Do you offer support after launch?",
-    a: "Yes. Starter includes 7 days of free support, Business 30 days and Premium 90 days. After that, you can choose the monthly maintenance plan at ₹2,500 per month.",
+    a: "Yes. Starter includes 7 days of free support, Business 30 days and Premium 90 days. After that, you can choose the monthly maintenance plan at $49 per month.",
   },
   {
     q: "Can you guarantee Google rankings?",
@@ -174,7 +174,7 @@ export default function PuneWebDevPage() {
     name: "Web Design & Development",
     serviceType: "Web Design and Development",
     description:
-      "Web design and development company in Pune. Fixed-price websites live in 7 days, from ₹12,999. Free 15-minute consultation. Get a quote today.",
+      "Web design and development company in Pune. Fixed-price websites live in 7 days, from $499. Free 15-minute consultation. Get a quote today.",
     provider: {
       "@type": "ProfessionalService",
       "@id": "https://www.techiitfly.com/#organization",
@@ -192,8 +192,8 @@ export default function PuneWebDevPage() {
     offers: {
       "@type": "Offer",
       price: "12999",
-      priceCurrency: "INR",
-      description: "Starter website up to 5 pages, live in 7 days, from ₹12,999.",
+      priceCurrency: "USD",
+      description: "Starter website up to 5 pages, live in 7 days, from $499.",
       url: `${SITE.siteUrl}/website-development-pune`,
     },
     url: `${SITE.siteUrl}/website-development-pune`,
@@ -283,7 +283,7 @@ export default function PuneWebDevPage() {
           >
             techiitfly is a <strong>web design company in Pune</strong> and full-service{" "}
             <strong>website development company in Pune</strong>. We build fast, mobile-friendly websites for
-            businesses at fixed prices, and Starter websites go live in 7 days. Prices start at ₹12,999 (excluding
+            businesses at fixed prices, and Starter websites go live in 7 days. Prices start at $499 (excluding
             GST).
           </p>
           <p
@@ -751,7 +751,7 @@ export default function PuneWebDevPage() {
                         >
                           website maintenance
                         </Link>{" "}
-                        at ₹2,500 per month.
+                        at $49 per month.
                       </>
                     ) : (
                       item.desc

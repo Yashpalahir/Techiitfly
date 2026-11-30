@@ -9,13 +9,16 @@ import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "About techiitfly | Website Development Company in Pune",
+    absolute: "About techiitfly | Websites, AI Chatbots & AI-Powered Platforms",
   },
   description:
-    "Meet the three co-founders of techiitfly, a Pune website development company. Two IIT Bombay alumni and one NIT Durgapur alumnus building fixed-price websites.",
+    "Meet the three co-founders of techiitfly, a Pune development company building websites, AI chatbots and AI-powered platforms for businesses. Two IIT Bombay alumni and one NIT Durgapur alumnus.",
   keywords: [
     "about techiitfly",
     "website development company in Pune",
+    "AI chatbot development company",
+    "AI chatbot for business",
+    "AI-powered platform development",
     "web design company Pune",
     "IIT Bombay web developers",
     "Aditya Chavhan",
@@ -26,17 +29,17 @@ export const metadata: Metadata = {
     canonical: "/about",
   },
   openGraph: buildOpenGraph({
-    title: "About techiitfly | Website Development Company in Pune",
+    title: "About techiitfly | Websites, AI Chatbots & AI-Powered Platforms",
     description:
-      "Meet the three co-founders of techiitfly, a Pune website development company. Two IIT Bombay alumni and one NIT Durgapur alumnus building fixed-price websites.",
+      "Meet the three co-founders of techiitfly, a Pune development company building websites, AI chatbots and AI-powered platforms for businesses. Two IIT Bombay alumni and one NIT Durgapur alumnus.",
     path: "/about",
     image: "/og/home.png",
-    alt: "About techiitfly — Website Development Company in Pune",
+    alt: "About techiitfly — Websites, AI Chatbots and AI-Powered Platforms",
   }),
   twitter: buildTwitter({
-    title: "About techiitfly | Website Development Company in Pune",
+    title: "About techiitfly | Websites, AI Chatbots & AI-Powered Platforms",
     description:
-      "Meet the three co-founders of techiitfly, a Pune website development company. Two IIT Bombay alumni and one NIT Durgapur alumnus building fixed-price websites.",
+      "Meet the three co-founders of techiitfly, a Pune development company building websites, AI chatbots and AI-powered platforms for businesses. Two IIT Bombay alumni and one NIT Durgapur alumnus.",
     image: "/og/home.png",
   }),
 };
@@ -76,11 +79,11 @@ const GLANCE_ROWS = [
   },
   {
     label: "Websites from",
-    value: "₹12,999 (excluding GST)",
+    value: "$499 (excluding GST)",
   },
   {
     label: "Mobile apps from",
-    value: "₹99,999 (excluding GST)",
+    value: "$2,999 (excluding GST)",
   },
   {
     label: "Delivery",
@@ -112,7 +115,7 @@ const HOW_WE_WORK_ITEMS = [
   },
   {
     title: "Support after launch.",
-    desc: "Free support for 7, 30 or 90 days depending on the package, then optional website maintenance at ₹2,500 per month.",
+    desc: "Free support for 7, 30 or 90 days depending on the package, then optional website maintenance at $49 per month.",
     hasMaintenanceLink: true,
   },
 ];
@@ -127,9 +130,9 @@ export default function AboutPage() {
         "@type": "AboutPage",
         "@id": "https://www.techiitfly.com/about#webpage",
         url: "https://www.techiitfly.com/about",
-        name: "About techiitfly | Website Development Company in Pune",
+        name: "About techiitfly | Websites, AI Chatbots & AI-Powered Platforms",
         description:
-          "Meet the three co-founders of techiitfly, a Pune website development company. Two IIT Bombay alumni and one NIT Durgapur alumnus building fixed-price websites.",
+          "Meet the three co-founders of techiitfly, a Pune development company building websites, AI chatbots and AI-powered platforms for businesses. Two IIT Bombay alumni and one NIT Durgapur alumnus.",
         about: {
           "@id": "https://www.techiitfly.com/#organization",
         },
@@ -258,9 +261,10 @@ export default function AboutPage() {
                 margin: "0 0 16px",
               }}
             >
-              techiitfly is a website development company in Pune. We build fast, mobile-friendly websites and mobile
-              apps for businesses at fixed prices, and Starter websites go live in 7 days. Three co-founders run the
-              company.
+              techiitfly is a development company in Pune that builds fast, mobile-friendly websites, AI chatbots and
+              AI-powered platforms for businesses. Our AI chatbots answer your customers from your own documents,
+              Google Sheets and website, and our AI platforms put the same idea to work inside your business. Websites
+              are fixed-price, and Starter websites go live in 7 days. Three co-founders run the company.
             </p>
             <p
               style={{
@@ -549,7 +553,7 @@ export default function AboutPage() {
                         >
                           website maintenance
                         </Link>{" "}
-                        at ₹2,500 per month.
+                        at $49 per month.
                       </>
                     ) : (
                       item.desc
@@ -602,7 +606,7 @@ export default function AboutPage() {
               >
                 <span style={{ color: "var(--accent)", fontWeight: 700 }}>●</span>
                 <span>
-                  Websites for businesses, from ₹12,999. See our{" "}
+                  Websites for businesses, from $499. See our{" "}
                   <Link
                     href="/pricing"
                     style={{ color: "var(--accent)", textDecoration: "underline", textUnderlineOffset: "3px", fontWeight: 600 }}
@@ -636,7 +640,7 @@ export default function AboutPage() {
                 }}
               >
                 <span style={{ color: "var(--accent)", fontWeight: 700 }}>●</span>
-                <span>Mobile apps, from ₹99,999.</span>
+                <span>Mobile apps, from $2,999.</span>
               </li>
 
               <li

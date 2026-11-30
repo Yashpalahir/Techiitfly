@@ -56,12 +56,13 @@ export default function ServicesSection() {
 
   services.push({
     id: "ai-chatbots",
-    name: "AI Chatbots & Assistants",
-    badge: "IN DEVELOPMENT",
+    name: "AI Chatbots for Business",
+    badge: "EARLY ACCESS",
     description:
-      "A chatbot that answers your customers from your own documents, Google Sheets and website, instead of guessing. We're building it in public.",
+      "An AI chatbot for your website that answers customers from your own documents, Google Sheets and website, instead of guessing.",
     bullets: [
       "Answers from your own data, with your rules and tone",
+      "Chat bubble for any website, in your customers' language, with voice",
       "Keeps up when your sheets, docs and website change",
       "Works with OpenAI, Claude or Gemini, on your own key",
     ],
@@ -71,6 +72,23 @@ export default function ServicesSection() {
     )}`,
     secondaryHref: "/blog?category=AI+%26+Chatbots",
     secondaryText: "Follow the 45-day build →",
+    isExternal: true,
+  });
+
+  services.push({
+    id: "ai-platforms",
+    name: "AI-Powered Platforms",
+    description:
+      "Custom web platforms with AI built in: search and answers over your company's knowledge, smart dashboards, and automation for everyday work.",
+    bullets: [
+      "Ask your data questions in plain English (docs, sheets, databases)",
+      "AI features added to your existing website or app",
+      "Built on the same engine as our AI chatbot, with your data kept private",
+    ],
+    ctaText: "Discuss your idea",
+    ctaHref: `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(
+      "Hi techiitfly, I'd like to discuss an AI-powered platform for my business."
+    )}`,
     isExternal: true,
   });
 

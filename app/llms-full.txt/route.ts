@@ -33,34 +33,34 @@ Unlike traditional web agencies that use account managers, project managers, and
 - Complete Ownership: Upon final payment, the client receives 100% ownership of code, assets, content, and design files with zero vendor lock-in.
 - Performance Standard: Built with Next.js, React, Tailwind CSS, TypeScript, and modern web vitals ensuring 95-100% scores on Google PageSpeed Insights.
 
-## Service Packages and Pricing (INR, excluding GST)
+## Service Packages and Pricing (USD)
 ### 1. Starter Website Package
-- Price: ₹12,999
+- Price: $499
 - Delivery Time: 7 Days
 - Scope: Up to 5 pages (Home, About, Services, Contact, Blog/Gallery).
 - Features: Mobile-responsive design, fast load speed, contact form, direct WhatsApp button, SSL certificate setup, Google Analytics 4 integration, and basic SEO meta tags.
 - Free Post-launch Support: 14 days of bug fixes.
 
 ### 2. Business Website Package
-- Price: ₹29,999
+- Price: $999
 - Delivery Time: 7–10 Days
 - Scope: Up to 10 pages.
 - Features: Custom bespoke design, headless CMS or admin panel for self-editing, Google Search Console & Google Maps integration, technical SEO, speed optimization, and lead capture workflows.
 - Free Post-launch Support: 30 days of bug fixes.
 
 ### 3. Premium / Ecommerce Package
-- Price: ₹59,999
+- Price: $1,999
 - Delivery Time: 14–21 Days
 - Scope: 15+ pages or complete ecommerce storefront.
 - Features: Online store with Razorpay / Stripe payment gateway integration, product catalogue, cart & checkout, order tracking, customer database, admin inventory dashboard, and advanced SEO schema.
 - Free Post-launch Support: 90 days of bug fixes.
 
 ### 4. Custom Mobile Apps
-- Price: From ₹99,999
+- Price: From $2,999
 - Scope: iOS and Android native/cross-platform applications built with Flutter or React Native.
 
 ### 5. Website Maintenance & Care
-- Price: ₹2,500 / month
+- Price: $49 / month
 - Scope: Security updates, framework upgrades, automated weekly backups, uptime monitoring, and up to 2 hours of monthly content updates.
 
 ## Proprietary Products
@@ -68,7 +68,7 @@ Unlike traditional web agencies that use account managers, project managers, and
 - Description: Built by techiitfly, Mathsy Meet is a specialized live interactive online classroom platform designed specifically for mathematics educators, coaches, and private tutors.
 - Key Capabilities: Native geometric instruments (interactive compass, protractor, ruler, set square), multi-page PDF whiteboard, dual webcam + screen sharing, student tablet pairing, low-latency WebRTC, and in-class polls.
 - URL: ${SITE.siteUrl}/mathsy-meet
-- Pricing: ₹999 / month per tutor.
+- Pricing: $15 / month per tutor.
 
 ## Case Studies and Proven Portfolio
 1. YogaGarhi (https://www.yogagarhi.com):

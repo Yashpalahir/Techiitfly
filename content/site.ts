@@ -88,7 +88,7 @@ export const SITE: SiteConfig = {
   googleReviewCount: undefined,
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://www.techiitfly.com",
   metaDescription:
-    "Website development company in Pune founded by IIT Bombay & NIT alumni (Yashpal Baldaniya, Rahul Singh Kotiyal, Aditya Chavhan). Fixed-price websites live in 7 days from ₹12,999.",
+    "Websites, AI chatbots and AI-powered platforms for businesses. A Pune development company founded by IIT Bombay & NIT alumni (Yashpal Baldaniya, Rahul Singh Kotiyal, Aditya Chavhan). Fixed-price websites live in 7 days from $499.",
   showIitClaim: false,
   showAppServices: true,
   showItServices: false,
@@ -97,16 +97,16 @@ export const SITE: SiteConfig = {
   meetAppUrl: "https://classroom-meet.vercel.app",
   meetDemoUrl: "",
   meetDemoReady: false,
-  mathsyMeetPrice: "₹999 / month per tutor",
+  mathsyMeetPrice: "$15 / month per tutor",
   legalEntityType: "",
   registeredAddress: "",
   gstin: "",
   gstApplicable: false,
   termsVersion: "2026-10-05",
   payments: {
-    starter: { advance: 6500, razorpayButtonId: "" },
-    business: { advance: 15000, razorpayButtonId: "" },
-    premium: { advance: 30000, razorpayButtonId: "" },
+    starter: { advance: 250, razorpayButtonId: "" },
+    business: { advance: 500, razorpayButtonId: "" },
+    premium: { advance: 1000, razorpayButtonId: "" },
     payQuoteUrl: "", // Razorpay Payment Page URL for custom quotes
   },
 };

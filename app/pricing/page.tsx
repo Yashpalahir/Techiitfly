@@ -10,14 +10,14 @@ import { buildOpenGraph, buildTwitter } from "@/lib/metadata";
 export const metadata: Metadata = {
   title: "Pricing — Websites & Mobile Apps at Fixed Prices",
   description:
-    "Websites & mobile apps. Delivered on time, at fixed prices. Websites from ₹12,999 and mobile apps from ₹99,999. Free 15-minute consultation.",
+    "Websites & mobile apps. Delivered on time, at fixed prices. Websites from $499 and mobile apps from $2,999. Free 15-minute consultation.",
   alternates: {
     canonical: "/pricing",
   },
   openGraph: buildOpenGraph({
     title: "Pricing — Websites & Mobile Apps at Fixed Prices | techiitfly",
     description:
-      "Websites & mobile apps. Delivered on time, at fixed prices. Websites from ₹12,999 and mobile apps from ₹99,999.",
+      "Websites & mobile apps. Delivered on time, at fixed prices. Websites from $499 and mobile apps from $2,999.",
     path: "/pricing",
     image: "/og/pricing.png",
     alt: "techiitfly Pricing — Websites & Mobile Apps at Fixed Prices",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   twitter: buildTwitter({
     title: "Pricing — Websites & Mobile Apps at Fixed Prices | techiitfly",
     description:
-      "Websites & mobile apps. Delivered on time, at fixed prices. Websites from ₹12,999 and mobile apps from ₹99,999.",
+      "Websites & mobile apps. Delivered on time, at fixed prices. Websites from $499 and mobile apps from $2,999.",
     image: "/og/pricing.png",
   }),
 };
@@ -38,7 +38,7 @@ export default function PricingPage() {
     "@type": "WebPage",
     name: "Pricing — Websites & Mobile Apps | techiitfly",
     description:
-      "Websites & mobile apps. Delivered on time, at fixed prices. Fixed pricing packages starting from ₹12,999 for websites and ₹99,999 for mobile apps.",
+      "Websites & mobile apps. Delivered on time, at fixed prices. Fixed pricing packages starting from $499 for websites and $2,999 for mobile apps.",
     url: `${SITE.siteUrl}/pricing`,
     dateModified: pageDate.iso,
     offers: getPricingJsonLdOffers(),
